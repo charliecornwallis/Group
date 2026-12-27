@@ -11,7 +11,7 @@
 <channel>
 	<title>
 	Comments on: Welcome Homa!	</title>
-	<atom:link href="https://charliecornwallis.github.io/Group/welcome-homa/feed/" rel="self" type="application/rss+xml" />
+	<atom:link href="https://charliecornwallis.github.io/Group/welcome-homa/feed/index.xml" rel="self" type="application/rss+xml" />
 	<link>https://charliecornwallis.github.io/Group/welcome-homa/</link>
 	<description>Research on Cooperation, Sex, Disease and Evolutionary Innovations</description>
 	<lastBuildDate>Fri, 22 Apr 2022 09:40:07 +0000</lastBuildDate>

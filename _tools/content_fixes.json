@@ -1,0 +1,235 @@
+{
+ "_comment": "Text corrections applied by _tools/postprocess.py after each export. Make the same edit in WordPress (see 'upstream'); the rule then reports 'already in place' and can be deleted.",
+ "fixes": [
+  {
+   "id": "title: Nature capitalised",
+   "files": [
+    "*"
+   ],
+   "find": "New paper out in nature",
+   "replace": "New paper out in Nature",
+   "upstream": "Posts > 'New paper out in nature' > edit title"
+  },
+  {
+   "id": "title: Report in Nature",
+   "files": [
+    "*"
+   ],
+   "find": "Report in nature on our expedition",
+   "replace": "Report in Nature on our expedition",
+   "upstream": "Posts > edit title"
+  },
+  {
+   "id": "title: MSc",
+   "files": [
+    "*"
+   ],
+   "find": "on getting his Msc",
+   "replace": "on getting his MSc",
+   "upstream": "Posts: Mart and Tamim > edit titles"
+  },
+  {
+   "id": "title: Jan presents",
+   "files": [
+    "*"
+   ],
+   "find": "Jan Presents poster",
+   "replace": "Jan presents poster",
+   "upstream": "Posts > edit title"
+  },
+  {
+   "id": "title: Philip on getting",
+   "files": [
+    "*"
+   ],
+   "find": "Congratulations to Philip to getting",
+   "replace": "Congratulations to Philip on getting",
+   "upstream": "Posts > edit title (keep slug)"
+  },
+  {
+   "id": "title: Well done",
+   "files": [
+    "*"
+   ],
+   "find": "Welldone to Markus",
+   "replace": "Well done to Markus",
+   "upstream": "Posts > edit title (keep slug)"
+  },
+  {
+   "id": "title: averse",
+   "files": [
+    "*"
+   ],
+   "find": "adverse to mating",
+   "replace": "averse to mating",
+   "upstream": "Posts > edit title (keep slug)"
+  },
+  {
+   "id": "title: Crafoord Foundation",
+   "files": [
+    "*"
+   ],
+   "find": "Crafoord foundation",
+   "replace": "Crafoord Foundation",
+   "upstream": "Posts > edit title"
+  },
+  {
+   "id": "title: MSc programme",
+   "files": [
+    "*"
+   ],
+   "find": "New MSc program in Evolutionary Biology",
+   "replace": "New MSc programme in Evolutionary Biology",
+   "upstream": "Posts > edit title"
+  },
+  {
+   "id": "home: choughs",
+   "files": [
+    "index.html",
+    "*.xml",
+    "*/index.html"
+   ],
+   "find": "White winged coughs",
+   "replace": "White-winged choughs",
+   "upstream": "Meta Slider 'Home' > slide caption"
+  },
+  {
+   "id": "home: dad's",
+   "files": [
+    "*"
+   ],
+   "find": "A dads life",
+   "replace": "A dad&#8217;s life",
+   "upstream": "Meta Slider 'Home' > slide caption (and image caption in Media)"
+  },
+  {
+   "id": "home: midnight",
+   "files": [
+    "index.html"
+   ],
+   "find": "12 O'clock at night in northern Sweden",
+   "replace": "Midnight in northern Sweden",
+   "upstream": "Meta Slider 'Home' > slide caption"
+  },
+  {
+   "id": "home: Earth",
+   "files": [
+    "index.html"
+   ],
+   "find": "Life on earth has been shaped",
+   "replace": "Life on Earth has been shaped",
+   "upstream": "Pages > Home"
+  },
+  {
+   "id": "home: question 2",
+   "files": [
+    "index.html"
+   ],
+   "find": "(2) How complex life is maintained?",
+   "replace": "(2) How is complex life maintained?",
+   "upstream": "Pages > Home"
+  },
+  {
+   "id": "research: uncharted",
+   "files": [
+    "research/index.html"
+   ],
+   "find": "unchartered",
+   "replace": "uncharted",
+   "upstream": "Portfolio Gallery > Evolutionary Innovation description"
+  },
+  {
+   "id": "research: multicellularity",
+   "files": [
+    "research/index.html"
+   ],
+   "find": "mutlicelluarity",
+   "replace": "multicellularity",
+   "upstream": "Portfolio Gallery > Disease description"
+  },
+  {
+   "id": "research: relative to",
+   "files": [
+    "research/index.html"
+   ],
+   "find": "relative solitary species",
+   "replace": "relative to solitary species",
+   "upstream": "Portfolio Gallery > Disease description"
+  },
+  {
+   "id": "people: lectureship",
+   "files": [
+    "people/index.html"
+   ],
+   "find": "lecturership",
+   "replace": "lectureship",
+   "upstream": "Pages > People (two entries)"
+  },
+  {
+   "id": "people: Qinyang to past members, add Raphaelle",
+   "files": [
+    "people/index.html"
+   ],
+   "find_regex": "(<p><b>PhD students</b></p>\\s*)<p><a href=\"([^\"]*/qinyang-li/)\"[^>]*>Qinyang Li</a></p>\\s*<p>(<a [^>]*><img [^>]*></a>)</p>\\s*(.*?Emily has taken up a VR research fellowship at Lund\\.</td>\\s*</tr>\\s*)",
+   "replace": "\\g<1><p><a href=\"https://charliecornwallis.github.io/Group/raphaelle-lebailly/\">Rapha&euml;lle Lebailly</a></p>\n\\g<4><tr style=\"height: 23px;\">\n<td style=\"width: 24.2857%; height: 23px; vertical-align: top; border-style: hidden; border-color: #fcfcfc;\">\n<a href=\"\\g<2>\">Qinyang Li</a>\\g<3>\n</td>\n<td style=\"width: 36.1219%; height: 23px; vertical-align: middle; border-style: hidden; border-color: #fcfcfc;\">Qinyang successfully defended his PhD thesis in 2025.</td>\n</tr>\n",
+   "done_if": "Qinyang successfully defended his PhD thesis",
+   "upstream": "Pages > People: move Qinyang to Past members; add Raphaëlle under PhD students"
+  },
+  {
+   "id": "charlie: Research Fellowship",
+   "files": [
+    "charlie-cornwallis/index.html"
+   ],
+   "find": "take up a Research Fellow in Ornithology",
+   "replace": "take up a Research Fellowship in Ornithology",
+   "upstream": "Pages > Charlie Cornwallis"
+  },
+  {
+   "id": "charlie: professor 2024, 2025 roles",
+   "files": [
+    "charlie-cornwallis/index.html"
+   ],
+   "find": "led to a senior lectureship in evolutionary biology at Lund.",
+   "replace": "led to a senior lectureship in evolutionary biology at Lund. In 2024 I was promoted to professor, and in 2025 I became Deputy Head of the Department of Biology at Lund University and a Scientist for the Society for the Protection of Underground Networks (SPUN).",
+   "upstream": "Pages > Charlie Cornwallis"
+  },
+  {
+   "id": "qinyang: PhD completed note",
+   "files": [
+    "qinyang-li/index.html"
+   ],
+   "find_regex": "(<div class=\"entry-content\">\\s*)",
+   "replace": "\\g<1><p><em>Qinyang completed his PhD in the group in 2025. The text below describes his PhD project.</em></p>\n",
+   "done_if": "Qinyang completed his PhD in the group",
+   "upstream": "Pages > Qinyang Li: add a first paragraph"
+  },
+  {
+   "id": "pubs: Erazo-Garcia author list",
+   "files": [
+    "publications/index.html"
+   ],
+   "find": "Erazo-­ Garcia, M. P. Sheyn, U. Barth, Z. K. Craig, R. J. Wessman, P. Jivaji, A. M. Ray, K. W. Svensson-­ Coelho, M. Cornwallis, C. K. Rengefors, K. Brussaard, C. P. D. Mohammad Moniruzzaman, M. Aylward, F. O. 2025.",
+   "replace": "Erazo-Garcia, M.P., Sheyn, U., Barth, Z.K., Craig, R.J., Wessman, P., Jivaji, A.M., Ray, K.W., Svensson-Coelho, M., Cornwallis, C.K., Rengefors, K., Brussaard, C.P.D., Moniruzzaman, M., Aylward, F.O. 2025.",
+   "upstream": "Pages > Publications: retype the author list (the pasted text contains hidden soft hyphens)"
+  },
+  {
+   "id": "pubs: AgriProbe year",
+   "files": [
+    "publications/index.html"
+   ],
+   "find": "Cornwallis, C.K. Engelbrecht, A. The benefits",
+   "replace": "Cornwallis, C.K., Engelbrecht, A. 2025. The benefits",
+   "upstream": "Pages > Publications"
+  },
+  {
+   "id": "pubs: Current Biology 2026 (Cornwallis et al.)",
+   "files": [
+    "publications/index.html"
+   ],
+   "find_regex": "(<li>\\s*<h5>(?:(?!</li>).)*?Van Nuland, M\\.E\\., Averill, C\\.)",
+   "replace": "<li>\n<h5><strong><span style=\"font-family: arial, helvetica, sans-serif;\"><span style=\"font-size: 12pt;\"><span lang=\"EN-AU\">Cornwallis, C.K., Van Nuland, M.E., Wegmann, A., Manley, B.F., Elhance, J., Stewart, J.D., Daws, C., Venturini, A.M., Hynson, N.A., Peay, K.G., Kiers, E.T., West, S.A. 2026. Symbiotic fungi underlie the regeneration potential of island rainforests. <em>Current Biology, </em>36, 2496–2506.e6. [<a href=\"https://charliecornwallis.github.io/Group/wp-content/uploads/library/cornwallis2026-885eab895c12606d.pdf\">pdf</a>]</span></span></span></strong></h5>\n</li>\n\\g<1>",
+   "done_if": "Symbiotic fungi underlie the regeneration potential of island rainforests",
+   "upstream": "Pages > Publications: add the Current Biology 2026 entry at the top"
+  }
+ ]
+}

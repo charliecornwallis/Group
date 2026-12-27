@@ -46,3 +46,8 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+# macOS and Dropbox clutter - never commit or publish these
+.DS_Store
+*conflicted copy*
+# Python byte-code caches from _tools
+__pycache__/

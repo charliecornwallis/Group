@@ -11,7 +11,7 @@
 <channel>
 	<title>
 	Comments for Cornwallis Group	</title>
-	<atom:link href="https://charliecornwallis.github.io/Group/comments/feed/" rel="self" type="application/rss+xml" />
+	<atom:link href="https://charliecornwallis.github.io/Group/comments/feed/index.xml" rel="self" type="application/rss+xml" />
 	<link>https://charliecornwallis.github.io/Group/</link>
 	<description>Research on Cooperation, Sex, Disease and Evolutionary Innovations</description>
 	<lastBuildDate>Mon, 20 Oct 2025 09:25:25 +0000</lastBuildDate>
